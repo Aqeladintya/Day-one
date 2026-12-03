@@ -1,0 +1,6 @@
+let phoneNumber = "628135792468";
+let lastThreeDigits = phoneNumber.length - 3;
+let result = phoneNumber.substring(0, lastThreeDigits) + "***";
+console.log(result);
+
+

@@ -1,0 +1,11 @@
+const totalDays = 400;
+
+const years = Math.floor(totalDays / 365);
+const remainingDays = totalDays % 365;
+
+const months = Math.floor(remainingDays / 30);
+const days = remainingDays % 30;
+
+console.log(`${years} year, ${months} month, ${days} day`);
+// 400 -> 1 year, 1 month, 5 day
+// 366 -> 1 year, 0 month, 1 day
