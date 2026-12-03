@@ -1,0 +1,11 @@
+const randomStr = 'Belajar';
+const findChar = 'a'
+
+let hasil = -1;
+for (let i = 0; i < randomStr.length; i++) {
+ if (randomStr[i] === findChar) {
+    hasil= i ;
+    break
+   }
+ }
+ console.log(hasil);
